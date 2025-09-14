@@ -1,0 +1,69 @@
+/* Nav wrapper */
+.navbar {
+  background: linear-gradient(90deg, #ffffff, #fbfdff);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.04);
+  padding: 0.5rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+}
+
+/* layout container */
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* brand */
+.navbar-brand a {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  text-decoration: none;
+  letter-spacing: 0.2px;
+}
+
+/* links group */
+.navbar-links {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* each link */
+.navbar-links a {
+  font-weight: 600;
+  color: #475569;
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 8px;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.08s ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a:focus {
+  color: #0d6efd;
+  background: rgba(13, 110, 253, 0.05);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+/* right-aligned links */
+.navbar-links.right {
+  margin-left: auto;
+}
+
+/* small screens: stack links and use compact layout */
+@media (max-width: 720px) {
+  .navbar-container {
+    padding: 0 8px;
+  }
+  .navbar-links.right {
+    display: none; /* keep it simple on small screens; you can add a hamburger later */
+  }
+}

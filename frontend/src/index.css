@@ -1,0 +1,184 @@
+/* ---------------- Dashboard / Card base ---------------- */
+.card.dash-card {
+  border-radius: 8px;
+  background: #fff;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.04);
+  border: 1px solid rgba(15,23,42,0.04);
+}
+
+/* compact card heading */
+.card .card-title {
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+/* small helper for summary boxes (Events Attending etc) */
+.summary-grid { display:flex; gap:16px; margin-bottom:18px; }
+.summary-item {
+  flex:1;
+  background:#fff;
+  border-radius:8px;
+  padding:14px 16px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.03);
+  text-align:center;
+  border: 1px solid rgba(15,23,42,0.03);
+}
+.summary-item .num { font-size:1.4rem; font-weight:700; margin-top:8px; }
+
+/* ---------------- Tables (Admin / Organizer style) ---------------- */
+.table-custom {
+  width:100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.03);
+}
+
+/* header block: light colored */
+.table-custom thead th {
+  background: linear-gradient(180deg,#fbfdff,#ffffff);
+  color:#0f172a;
+  font-weight:700;
+  font-size: .95rem;
+  padding: 12px 14px;
+  border-bottom: 2px solid rgba(15,23,42,0.04);
+  text-align:left;
+}
+
+/* body rows */
+.table-custom tbody td {
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+  vertical-align: middle;
+  color: #334155;
+  font-size: .94rem;
+}
+
+/* zebra */
+.table-custom tbody tr:nth-child(odd) td {
+  background: #fbfbfd;
+}
+
+/* subtle row hover */
+.table-custom tbody tr:hover td {
+  background: #f3f7fb;
+}
+
+/* small compact table */
+.table-compact thead th,
+.table-compact tbody td {
+  padding: 8px 10px;
+  font-size: .9rem;
+}
+
+/* table action buttons container */
+.table-actions { display:flex; gap:8px; align-items:center; }
+
+/* ---------------- Badges & Buttons ---------------- */
+.badge-pill {
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:20px;
+  font-weight:700;
+  font-size: .78rem;
+}
+
+/* role badges */
+.badge-organizer { background:#fef3c7; color:#92400e; border:1px solid rgba(249,205,77,0.12); }
+.badge-participant { background:#d1fae5; color:#065f46; border:1px solid rgba(16,185,129,0.08); }
+.badge-admin { background:#dbeafe; color:#1e40af; border:1px solid rgba(59,130,246,0.08); }
+
+/* action buttons */
+.btn-action {
+  padding:6px 10px;
+  border-radius:6px;
+  font-size:.85rem;
+  font-weight:700;
+  border:1px solid rgba(0,0,0,0.06);
+  cursor:pointer;
+}
+.btn-delete { background:#ffecec; color:#b91c1c; border-color: rgba(185,28,28,0.08); }
+.btn-promote { background:#fff7ed; color:#c2410c; border-color: rgba(194,65,12,0.06); }
+.btn-primary-compact { background:#10b981; color:#fff; border: none; }
+
+/* small ghost link */
+.link-ghost { color:#0d6efd; text-decoration:none; font-weight:600; }
+
+/* ---------------- Events list (simple join/available lists) ---------------- */
+.events-list { list-style:none; padding:0; margin:0; display:block; }
+.events-list li {
+  padding:10px 12px;
+  border:1px solid rgba(15,23,42,0.04);
+  border-radius:6px;
+  margin-bottom:8px;
+  background:#fff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.02);
+}
+.events-list li .meta { color:#64748b; font-size:.9rem; }
+
+/* ---------------- Responsive tweaks ---------------- */
+@media (max-width: 900px) {
+  .summary-grid { flex-direction:column; }
+  .table-custom thead th { font-size:.9rem; }
+}
+/* Login page styles (modern, centered card) */
+.login-bg {
+  background: linear-gradient(180deg, #f6f9fc 0%, #ffffff 40%);
+  padding: 2rem;
+}
+
+/* main card */
+.login-card {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), #ffffff);
+  border: 1px solid rgba(15,23,42,0.04);
+  box-shadow: 0 12px 40px rgba(2,6,23,0.06);
+}
+
+/* logo circle */
+.logo-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg,#e6f0ff,#fff);
+  border: 1px solid rgba(13,110,253,0.06);
+}
+
+/* subtle input focus */
+.form-control:focus {
+  box-shadow: 0 6px 16px rgba(13,110,253,0.08);
+  border-color: #0d6efd;
+  outline: none;
+}
+
+/* bigger form inputs */
+.form-control-lg {
+  height: 48px;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+}
+
+/* ghost link style */
+.link-ghost { color: #0d6efd; text-decoration: none; font-weight: 600; }
+.link-ghost:hover { text-decoration: underline; }
+
+/* invalid feedback smaller & bolder */
+.invalid-feedback { font-size: .85rem; }
+
+/* mobile tweaks */
+@media (max-width: 520px) {
+  .login-card { padding: 1.25rem; margin: 0 8px; }
+  .logo-circle { width: 42px; height: 42px; }
+}
